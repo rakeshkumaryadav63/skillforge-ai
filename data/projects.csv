@@ -1,0 +1,21 @@
+title,skills,difficulty,career_tags,description
+Movie Recommendation System,python machine learning collaborative filtering cosine similarity pandas,Intermediate,data scientist ml engineer,Build a Netflix-style movie recommender using collaborative filtering and content-based filtering.
+Customer Churn Prediction,python machine learning classification random forest xgboost feature engineering,Intermediate,data scientist ml engineer,Predict customer churn for a telecom company using classification algorithms.
+Sentiment Analysis Dashboard,nlp python sentiment analysis streamlit twitter api visualization,Intermediate,nlp engineer data scientist,Real-time Twitter sentiment analysis with interactive dashboard.
+Stock Price Predictor,python lstm deep learning time series forecasting tensorflow,Advanced,data scientist ml engineer,LSTM-based stock price prediction with technical indicators.
+Resume Parser & Job Matcher,nlp python spacy text extraction machine learning matching,Advanced,nlp engineer ai engineer,Extract skills from resumes and match with job descriptions.
+E-Commerce Analytics Dashboard,python pandas sql power bi tableau data visualization,Beginner,data analyst business analyst,End-to-end analytics pipeline for an e-commerce dataset.
+Image Classification with CNN,deep learning cnn tensorflow keras image classification python,Intermediate,ml engineer ai engineer,Classify images using custom CNN architecture trained on real data.
+Fraud Detection System,machine learning anomaly detection imbalanced data xgboost python,Advanced,data scientist ml engineer,Credit card fraud detection using ensemble methods and anomaly detection.
+Chatbot with RAG,llm langchain openai vector database rag python,Advanced,ai engineer ml engineer,Intelligent chatbot using Retrieval-Augmented Generation with custom documents.
+COVID-19 Data Dashboard,python pandas plotly streamlit data visualization api,Beginner,data analyst data scientist,Interactive COVID-19 global statistics dashboard with forecasting.
+Fake News Detector,nlp machine learning text classification tfidf logistic regression,Intermediate,nlp engineer data scientist,Classify news articles as real or fake using NLP techniques.
+Real-time Object Detection,computer vision yolo opencv deep learning python,Advanced,ai engineer ml engineer computer vision engineer,Real-time object detection using YOLOv8 and webcam feed.
+SQL Sales Analytics System,sql database postgres data analysis reporting aggregation,Beginner,data analyst data engineer,End-to-end sales analytics using complex SQL queries and stored procedures.
+ETL Pipeline with Airflow,airflow python etl data engineering pipeline sql,Advanced,data engineer,Automated ETL pipeline orchestrated with Apache Airflow.
+A/B Testing Framework,statistics python hypothesis testing experimentation analytics,Intermediate,data scientist data analyst,Statistical A/B testing framework for web product experiments.
+Medical Image Segmentation,deep learning unet tensorflow medical imaging computer vision,Advanced,ai engineer ml engineer,Brain tumor segmentation using U-Net architecture.
+Predictive Maintenance System,machine learning iot sensor data time series anomaly detection,Advanced,data scientist ml engineer data engineer,Predict equipment failures using sensor telemetry data.
+Personal Finance Tracker,python pandas sqlite flask data analysis visualization,Beginner,backend developer data analyst,Web app to track personal expenses with ML-based categorization.
+Podcast Transcript Search Engine,nlp whisper vector search embeddings python streamlit,Advanced,ai engineer nlp engineer,Semantic search over podcast transcripts using LLM embeddings.
+House Price Prediction,machine learning regression feature engineering scikit-learn python,Beginner,data scientist ml engineer,Predict house prices using regression models with EDA and feature engineering.

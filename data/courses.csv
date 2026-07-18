@@ -1,0 +1,81 @@
+title,skills,category,difficulty,rating,duration,platform,career_tags,url
+Python for Everybody,python basics variables loops functions,Programming,Beginner,4.8,30h,Coursera,data scientist ml engineer backend developer,https://coursera.org/learn/python
+Automate the Boring Stuff with Python,python automation scripting file handling,Programming,Beginner,4.7,20h,Udemy,backend developer data engineer,https://udemy.com/course/automate
+Python OOP Mastery,python oop classes inheritance polymorphism,Programming,Intermediate,4.6,25h,Udemy,backend developer ml engineer software engineer,https://udemy.com
+Advanced Python Programming,python decorators generators metaclasses async concurrency,Programming,Advanced,4.7,40h,Pluralsight,backend developer software engineer ml engineer,https://pluralsight.com
+Python Data Structures & Algorithms,python dsa arrays trees graphs dynamic programming,Programming,Intermediate,4.5,35h,Udemy,software engineer ml engineer backend developer,https://udemy.com
+Machine Learning by Andrew Ng,machine learning supervised unsupervised regression classification clustering neural networks,Machine Learning,Intermediate,4.9,60h,Coursera,data scientist ml engineer ai engineer,https://coursera.org/learn/machine-learning
+ML Fundamentals with Scikit-Learn,scikit-learn machine learning pipelines cross validation feature engineering,Machine Learning,Intermediate,4.6,28h,DataCamp,data scientist ml engineer,https://datacamp.com
+Hands-On Machine Learning with Scikit-Learn & TensorFlow,machine learning deep learning tensorflow keras scikit-learn,Machine Learning,Advanced,4.8,50h,O'Reilly,ml engineer ai engineer data scientist,https://oreilly.com
+Feature Engineering for ML,feature engineering preprocessing encoding scaling imputation,Machine Learning,Intermediate,4.5,20h,Coursera,data scientist ml engineer,https://coursera.org
+ML Model Deployment with Flask & Docker,flask docker deployment mlops rest api containerization,Machine Learning,Advanced,4.6,30h,Udemy,ml engineer ai engineer backend developer,https://udemy.com
+Deep Learning Specialization,deep learning neural networks cnn rnn lstm optimization regularization,Deep Learning,Advanced,4.9,80h,Coursera,ml engineer ai engineer data scientist,https://coursera.org/specializations/deep-learning
+PyTorch for Deep Learning,pytorch deep learning autograd custom datasets training loops,Deep Learning,Advanced,4.7,45h,Udemy,ml engineer ai engineer,https://udemy.com
+TensorFlow Developer Certificate,tensorflow keras cnn nlp time series deployment,Deep Learning,Intermediate,4.8,60h,Coursera,ml engineer ai engineer data scientist,https://coursera.org
+Computer Vision with OpenCV & Deep Learning,computer vision opencv image classification object detection yolo,Deep Learning,Advanced,4.6,40h,Udemy,ai engineer ml engineer computer vision engineer,https://udemy.com
+NLP with Transformers,nlp transformers bert gpt hugging face text classification summarization,Deep Learning,Advanced,4.8,50h,Hugging Face,ai engineer nlp engineer ml engineer,https://huggingface.co/course
+Data Science A-Z,data science pandas numpy matplotlib seaborn eda statistics,Data Science,Beginner,4.6,40h,Udemy,data scientist data analyst,https://udemy.com
+Applied Data Science with Python,python pandas numpy scipy statistics visualization hypothesis testing,Data Science,Intermediate,4.7,45h,Coursera,data scientist data analyst ml engineer,https://coursera.org
+Statistics for Data Science,statistics probability distributions hypothesis testing anova regression,Data Science,Intermediate,4.5,35h,Udemy,data scientist data analyst,https://udemy.com
+Exploratory Data Analysis (EDA) Masterclass,eda data cleaning outlier detection visualization correlation pandas,Data Science,Intermediate,4.6,25h,DataCamp,data scientist data analyst,https://datacamp.com
+Data Science Interview Preparation,data science statistics ml algorithms sql python probability interview,Data Science,Advanced,4.7,30h,Udemy,data scientist ml engineer,https://udemy.com
+Excel to Python: Data Analysis,pandas excel data analysis pivot tables groupby aggregation,Data Analysis,Beginner,4.5,20h,DataCamp,data analyst business analyst,https://datacamp.com
+Power BI for Data Analysts,power bi dax data modeling dashboards business intelligence,Data Analysis,Beginner,4.6,25h,Udemy,data analyst business analyst,https://udemy.com
+Tableau for Business Intelligence,tableau visualization dashboards calculated fields filters,Data Analysis,Beginner,4.7,22h,Udemy,data analyst business analyst,https://udemy.com
+Advanced Excel for Data Analysis,excel pivot tables vlookup macros vba data analysis,Data Analysis,Intermediate,4.4,18h,Coursera,data analyst business analyst,https://coursera.org
+Google Analytics Masterclass,google analytics web analytics metrics funnels tracking,Data Analysis,Beginner,4.5,15h,Udemy,data analyst marketing analyst,https://udemy.com
+SQL for Data Science,sql queries joins aggregations subqueries window functions,SQL & Databases,Beginner,4.7,20h,Coursera,data analyst data scientist data engineer,https://coursera.org
+Advanced SQL: Analytics & Performance,sql window functions ctes query optimization indexing,SQL & Databases,Advanced,4.6,28h,DataCamp,data analyst data engineer backend developer,https://datacamp.com
+PostgreSQL Masterclass,postgresql database design jsonb stored procedures triggers,SQL & Databases,Intermediate,4.5,30h,Udemy,backend developer data engineer,https://udemy.com
+MongoDB for Developers,mongodb nosql document database aggregation pipeline atlas,SQL & Databases,Intermediate,4.5,25h,MongoDB University,backend developer data engineer,https://university.mongodb.com
+Database Design & Normalization,database design normalization er diagrams relational model,SQL & Databases,Beginner,4.4,15h,Coursera,data engineer backend developer data analyst,https://coursera.org
+Generative AI with LLMs,generative ai llm prompt engineering fine tuning rag langchain,AI & GenAI,Advanced,4.8,30h,Coursera,ai engineer ml engineer,https://coursera.org/learn/generative-ai-with-llms
+LangChain & Vector Databases,langchain openai embeddings vector database chroma pinecone rag,AI & GenAI,Advanced,4.7,25h,Udemy,ai engineer ml engineer,https://udemy.com
+Prompt Engineering Masterclass,prompt engineering chatgpt claude llm chain of thought few shot,AI & GenAI,Intermediate,4.6,10h,Udemy,ai engineer ml engineer,https://udemy.com
+Building AI Agents with AutoGPT,ai agents autogpt tool use planning memory langchain,AI & GenAI,Advanced,4.5,20h,Udemy,ai engineer ml engineer,https://udemy.com
+Fine-Tuning LLMs with LoRA & QLoRA,llm fine tuning lora qlora hugging face peft transformers,AI & GenAI,Advanced,4.7,20h,Hugging Face,ai engineer ml engineer,https://huggingface.co
+MLOps Fundamentals,mlops cicd pipelines model monitoring data versioning dvc,MLOps,Advanced,4.6,35h,Coursera,ml engineer data engineer ai engineer,https://coursera.org
+Docker & Kubernetes for ML,docker kubernetes containerization orchestration deployment scaling,MLOps,Advanced,4.7,40h,Udemy,ml engineer data engineer backend developer,https://udemy.com
+Apache Airflow for Data Pipelines,airflow dags etl pipeline orchestration scheduling,MLOps,Intermediate,4.5,25h,Udemy,data engineer ml engineer,https://udemy.com
+MLflow for ML Lifecycle,mlflow experiment tracking model registry model serving,MLOps,Intermediate,4.5,15h,Databricks,ml engineer data engineer,https://mlflow.org
+CI/CD for ML with GitHub Actions,github actions cicd testing automation ml pipeline,MLOps,Intermediate,4.4,15h,GitHub,ml engineer software engineer data engineer,https://github.com
+Data Engineering Zoomcamp,data engineering etl spark kafka airflow bigquery data warehouse,Data Engineering,Advanced,4.8,80h,DataTalks,data engineer,https://datatalks.club/courses/data-engineering.html
+Apache Spark for Big Data,spark pyspark rdd dataframe streaming big data hadoop,Data Engineering,Advanced,4.6,45h,Udemy,data engineer,https://udemy.com
+Kafka: Real-time Data Streaming,kafka streaming real time data pipelines producers consumers,Data Engineering,Advanced,4.5,30h,Udemy,data engineer backend developer,https://udemy.com
+Cloud Data Engineering on GCP,google cloud bigquery dataflow pub sub cloud storage gcp,Data Engineering,Advanced,4.7,40h,Google Cloud,data engineer cloud engineer,https://cloud.google.com/training
+dbt (Data Build Tool) Fundamentals,dbt sql data transformation analytics engineering warehouse,Data Engineering,Intermediate,4.6,20h,dbt Labs,data engineer analytics engineer,https://courses.getdbt.com
+FastAPI — Modern Python APIs,fastapi rest api python async pydantic swagger openapi,Backend Development,Intermediate,4.8,25h,Udemy,backend developer ml engineer,https://udemy.com
+Django Full-Stack Web Development,django orm templates rest api authentication deployment,Backend Development,Intermediate,4.6,45h,Udemy,backend developer software engineer,https://udemy.com
+Flask for APIs & ML Deployment,flask rest api blueprints authentication sqlalchemy deployment,Backend Development,Beginner,4.5,20h,Udemy,backend developer ml engineer,https://udemy.com
+System Design for Interviews,system design scalability databases caching load balancing microservices,Backend Development,Advanced,4.8,30h,Educative,backend developer software engineer ml engineer,https://educative.io
+Microservices with Python,microservices docker kubernetes grpc message queues python,Backend Development,Advanced,4.6,40h,Udemy,backend developer software engineer,https://udemy.com
+Mathematics for Machine Learning,linear algebra calculus probability statistics ml math,Mathematics,Intermediate,4.7,50h,Coursera,data scientist ml engineer ai engineer,https://coursera.org/specializations/mathematics-machine-learning
+Linear Algebra for AI,linear algebra vectors matrices eigenvalues svd pca,Mathematics,Intermediate,4.6,25h,MIT OpenCourseWare,data scientist ml engineer,https://ocw.mit.edu
+Calculus for ML & Optimization,calculus derivatives gradients chain rule optimization backpropagation,Mathematics,Intermediate,4.5,20h,Khan Academy,ml engineer data scientist,https://khanacademy.org
+Probability & Statistics for DS,probability bayes theorem distributions hypothesis testing confidence intervals,Mathematics,Beginner,4.7,30h,Coursera,data scientist data analyst,https://coursera.org
+Graph Theory for ML,graph theory networks graph neural networks knowledge graphs,Mathematics,Advanced,4.4,20h,Udemy,ml engineer ai engineer,https://udemy.com
+AWS Solutions Architect,aws cloud ec2 s3 lambda rds vpc iam deployment,Cloud Computing,Intermediate,4.7,50h,AWS Training,cloud engineer data engineer ml engineer,https://aws.amazon.com/training
+Azure for Data Scientists,azure machine learning studio databricks mlflow deployment automl,Cloud Computing,Intermediate,4.5,35h,Microsoft Learn,data scientist ml engineer cloud engineer,https://learn.microsoft.com
+Google Cloud ML Engineer,gcp vertex ai bigquery tensorflow serving dataflow,Cloud Computing,Advanced,4.6,40h,Google Cloud,ml engineer data engineer cloud engineer,https://cloud.google.com
+Serverless Applications with AWS Lambda,aws lambda serverless api gateway dynamodb event driven,Cloud Computing,Intermediate,4.5,20h,Udemy,backend developer cloud engineer,https://udemy.com
+Cloud Security Fundamentals,cloud security iam policies encryption network security compliance,Cloud Computing,Intermediate,4.4,25h,Coursera,cloud engineer backend developer,https://coursera.org
+Data Visualization with Matplotlib & Seaborn,matplotlib seaborn visualization charts plots heatmaps,Data Visualization,Beginner,4.6,15h,DataCamp,data scientist data analyst,https://datacamp.com
+Plotly & Dash for Interactive Dashboards,plotly dash interactive charts dashboards callbacks python,Data Visualization,Intermediate,4.7,20h,Udemy,data scientist data analyst ml engineer,https://udemy.com
+D3.js Data Visualization,d3js javascript svg data visualization web charts,Data Visualization,Advanced,4.5,30h,Udemy,data analyst frontend developer,https://udemy.com
+Storytelling with Data,data storytelling communication charts design principles persuasion,Data Visualization,Beginner,4.8,10h,Coursera,data analyst data scientist business analyst,https://coursera.org
+Natural Language Processing Specialization,nlp text classification sentiment analysis named entity recognition sequence models attention,NLP,Advanced,4.8,70h,Coursera,nlp engineer ai engineer ml engineer,https://coursera.org/specializations/natural-language-processing
+Sentiment Analysis with Python,nlp sentiment analysis vader textblob sklearn logistic regression,NLP,Intermediate,4.5,15h,Udemy,nlp engineer data scientist,https://udemy.com
+Text Mining & Information Extraction,text mining regex information extraction spacy ner relation extraction,NLP,Intermediate,4.4,20h,DataCamp,nlp engineer data scientist,https://datacamp.com
+Speech Recognition & NLP,speech recognition wav2vec whisper audio nlp python,NLP,Advanced,4.6,25h,Udemy,ai engineer nlp engineer,https://udemy.com
+Building Chatbots with Rasa & OpenAI,chatbot rasa intent recognition dialogue management openai api,NLP,Advanced,4.5,25h,Udemy,ai engineer nlp engineer ml engineer,https://udemy.com
+Time Series Forecasting with Python,time series forecasting arima sarima prophet lstm statsmodels,Time Series,Intermediate,4.6,30h,Udemy,data scientist ml engineer data analyst,https://udemy.com
+Stock Market Prediction with ML,stock prediction financial data lstm time series technical indicators,Time Series,Advanced,4.4,20h,Udemy,data scientist ml engineer quant analyst,https://udemy.com
+IoT Data Analysis & Anomaly Detection,iot sensor data anomaly detection time series edge computing,Time Series,Advanced,4.3,25h,Coursera,data engineer data scientist,https://coursera.org
+Reinforcement Learning Specialization,reinforcement learning q learning policy gradient actor critic openai gym,Reinforcement Learning,Advanced,4.7,60h,Coursera,ai engineer ml engineer research scientist,https://coursera.org/specializations/reinforcement-learning
+Deep Reinforcement Learning with PyTorch,deep rl dqn ppo a3c pytorch game playing robotics,Reinforcement Learning,Advanced,4.6,40h,Udemy,ai engineer ml engineer,https://udemy.com
+Recommendation Systems with Python,recommendation systems collaborative filtering content based matrix factorization svd,Recommendation Systems,Intermediate,4.7,25h,Coursera,ml engineer data scientist ai engineer,https://coursera.org
+Building Netflix-style Recommenders,recommendation systems deep learning embeddings neural collaborative filtering,Recommendation Systems,Advanced,4.6,30h,Udemy,ml engineer ai engineer,https://udemy.com
+Git & GitHub Complete Guide,git github version control branching merging pull requests,Developer Tools,Beginner,4.7,12h,Udemy,software engineer backend developer ml engineer data scientist,https://udemy.com
+Linux Command Line Mastery,linux bash shell scripting terminal commands file system,Developer Tools,Beginner,4.6,15h,Udemy,software engineer backend developer data engineer,https://udemy.com
+VS Code Power User,vscode extensions debugging git integration productivity shortcuts,Developer Tools,Beginner,4.5,8h,Udemy,software engineer backend developer ml engineer,https://udemy.com
+Jupyter Notebooks for Data Science,jupyter notebooks widgets magic commands nbconvert ipywidgets,Developer Tools,Beginner,4.5,10h,DataCamp,data scientist data analyst,https://datacamp.com

@@ -1,0 +1,224 @@
+{
+  "Data Scientist": {
+    "required_skills": [
+      "python",
+      "machine learning",
+      "statistics",
+      "pandas",
+      "numpy",
+      "scikit-learn",
+      "sql",
+      "data visualization",
+      "eda",
+      "feature engineering"
+    ],
+    "nice_to_have": [
+      "deep learning",
+      "nlp",
+      "r",
+      "spark",
+      "cloud"
+    ],
+    "description": "Analyze complex datasets, build predictive models, and translate data into business insights.",
+    "avg_salary": "\u20b98\u201325 LPA",
+    "companies": [
+      "Flipkart",
+      "Ola",
+      "Paytm",
+      "Amazon",
+      "Google",
+      "Fractal Analytics"
+    ]
+  },
+  "ML Engineer": {
+    "required_skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "tensorflow",
+      "pytorch",
+      "scikit-learn",
+      "mlops",
+      "docker",
+      "git",
+      "api development"
+    ],
+    "nice_to_have": [
+      "kubernetes",
+      "spark",
+      "cloud",
+      "c++"
+    ],
+    "description": "Build, optimize, and deploy machine learning models at scale in production systems.",
+    "avg_salary": "\u20b912\u201335 LPA",
+    "companies": [
+      "Google",
+      "Meta",
+      "Microsoft",
+      "Walmart Labs",
+      "Samsung"
+    ]
+  },
+  "Data Analyst": {
+    "required_skills": [
+      "sql",
+      "excel",
+      "python",
+      "pandas",
+      "data visualization",
+      "statistics",
+      "power bi",
+      "tableau"
+    ],
+    "nice_to_have": [
+      "machine learning",
+      "r",
+      "google analytics"
+    ],
+    "description": "Collect, process, and analyze data to answer business questions and inform strategy.",
+    "avg_salary": "\u20b95\u201315 LPA",
+    "companies": [
+      "Accenture",
+      "Infosys",
+      "Deloitte",
+      "TCS",
+      "KPMG"
+    ]
+  },
+  "AI Engineer": {
+    "required_skills": [
+      "python",
+      "deep learning",
+      "llm",
+      "langchain",
+      "nlp",
+      "computer vision",
+      "transformers",
+      "api development",
+      "docker"
+    ],
+    "nice_to_have": [
+      "rlhf",
+      "mlops",
+      "kubernetes",
+      "rust"
+    ],
+    "description": "Design and build AI systems including LLM applications, agents, and multi-modal models.",
+    "avg_salary": "\u20b915\u201345 LPA",
+    "companies": [
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind",
+      "Microsoft AI",
+      "Sarvam AI"
+    ]
+  },
+  "Data Engineer": {
+    "required_skills": [
+      "python",
+      "sql",
+      "spark",
+      "airflow",
+      "kafka",
+      "etl",
+      "data warehousing",
+      "cloud",
+      "docker"
+    ],
+    "nice_to_have": [
+      "dbt",
+      "terraform",
+      "flink",
+      "kubernetes"
+    ],
+    "description": "Build and maintain data infrastructure, pipelines, and warehouses for analytics teams.",
+    "avg_salary": "\u20b910\u201328 LPA",
+    "companies": [
+      "Swiggy",
+      "Zomato",
+      "Razorpay",
+      "PhonePe",
+      "Atlassian"
+    ]
+  },
+  "Backend Developer": {
+    "required_skills": [
+      "python",
+      "fastapi",
+      "django",
+      "flask",
+      "sql",
+      "rest api",
+      "git",
+      "docker",
+      "system design"
+    ],
+    "nice_to_have": [
+      "kubernetes",
+      "redis",
+      "message queues",
+      "microservices"
+    ],
+    "description": "Build server-side logic, APIs, and databases that power web and mobile applications.",
+    "avg_salary": "\u20b98\u201322 LPA",
+    "companies": [
+      "Razorpay",
+      "Zepto",
+      "CRED",
+      "Meesho",
+      "BrowserStack"
+    ]
+  },
+  "NLP Engineer": {
+    "required_skills": [
+      "python",
+      "nlp",
+      "transformers",
+      "hugging face",
+      "deep learning",
+      "text classification",
+      "pytorch"
+    ],
+    "nice_to_have": [
+      "llm",
+      "rlhf",
+      "speech recognition",
+      "multilingual models"
+    ],
+    "description": "Build NLP systems including language models, chatbots, and text analysis tools.",
+    "avg_salary": "\u20b912\u201330 LPA",
+    "companies": [
+      "Sarvam AI",
+      "Krutrim",
+      "Vernacular.ai",
+      "Yellow.ai",
+      "Microsoft"
+    ]
+  },
+  "Research Scientist": {
+    "required_skills": [
+      "python",
+      "deep learning",
+      "mathematics",
+      "reinforcement learning",
+      "paper reading",
+      "pytorch",
+      "statistics"
+    ],
+    "nice_to_have": [
+      "published papers",
+      "c++",
+      "jax",
+      "differential equations"
+    ],
+    "description": "Conduct novel AI/ML research to advance the state of the art in a specific domain.",
+    "avg_salary": "\u20b920\u201360 LPA",
+    "companies": [
+      "Google DeepMind",
+      "Meta AI",
+      "OpenAI",
+      "IIT/IISc Labs",
+      "Microsoft Research"
+    ]
+  }
+}
