@@ -1095,14 +1095,6 @@ def page_chat(user_skills, career_goal, rec, career_roles):
 
     st.markdown("<br>", unsafe_allow_html=True)
 
-    # Input
-    col1, col2 = st.columns([5, 1])
-    with col1:
-        user_input = st.text_input("Ask your AI mentor...", key="chat_input", label_visibility="collapsed",
-                                   placeholder="e.g. What should I learn next to become a Data Scientist?")
-    with col2:
-        send = st.button("Send ➤")
-
     # Quick question chips
     st.markdown("**Quick questions:**")
     qcols = st.columns(4)
@@ -1112,18 +1104,28 @@ def page_chat(user_skills, career_goal, rec, career_roles):
         "How do I get an internship?",
         "Best resources for ML?",
     ]
+    clicked_q = None
     for i, q in enumerate(quick_qs):
         with qcols[i]:
             if st.button(q, key=f"q_{i}"):
-                user_input = q
-                send = True
+                clicked_q = q
 
-    if (send or user_input) and user_input:
+    # Chat input widget
+    user_input = st.chat_input("Ask your AI mentor...")
+
+    # Determine active prompt (either chat input or quick question chip)
+    active_prompt = None
+    if user_input:
+        active_prompt = user_input
+    elif clicked_q:
+        active_prompt = clicked_q
+
+    if active_prompt:
         # Add user message
-        st.session_state.chat_history.append({"role": "user", "text": user_input})
+        st.session_state.chat_history.append({"role": "user", "text": active_prompt})
 
         # Generate rule-based intelligent response
-        response = generate_mentor_response(user_input, user_skills, career_goal, rec, career_roles)
+        response = generate_mentor_response(active_prompt, user_skills, career_goal, rec, career_roles)
         st.session_state.chat_history.append({"role": "ai", "text": response})
         st.rerun()
 
