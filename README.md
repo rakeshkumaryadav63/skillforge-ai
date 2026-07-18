@@ -2,6 +2,8 @@
 
 > An AI-powered personalized career guidance platform that analyzes your skills, detects gaps, recommends courses, generates learning roadmaps, and guides you to your dream tech career.
 
+🚀 **Live App:** [https://skillforge-skill.streamlit.app/](https://skillforge-skill.streamlit.app/)
+
 [![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.35-red?logo=streamlit)](https://streamlit.io)
 [![ML](https://img.shields.io/badge/ML-Scikit--Learn-orange?logo=scikit-learn)](https://scikit-learn.org)
